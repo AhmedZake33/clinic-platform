@@ -96,96 +96,163 @@ A web platform that runs a clinic's daily work in one place. Each clinic has its
 
 ## Screenshots · صور المنصة
 
-### 01 — صفحة الهبوط · Landing page
+تحت كل صورة تعليق بالعربي ثم بالإنجليزي. · Each screenshot is captioned in Arabic, then in English.
 
-![Landing page](screenshots/01-landing.png)
+### 01 — صفحة الهبوط
+
+![صفحة الهبوط](screenshots/01-landing.png)
+
+<div dir="rtl">
 
 صفحة الهبوط: عرض للمزايا الأساسية وروابط لوحة التحكم والتواصل والدعم، مع تبديل اللغة عربي/إنجليزي.
-Public landing page with the core features, entry points to the dashboard and support, and a language switch.
 
-### 02 — تسجيل الدخول · Sign-in
+</div>
 
-![Sign-in](screenshots/02-login.png)
+*Landing page: the public marketing page with the core features, entry points to the dashboard and support, and a language switch.*
+
+### 02 — تسجيل الدخول
+
+![تسجيل الدخول](screenshots/02-login.png)
+
+<div dir="rtl">
 
 شاشة تسجيل الدخول بالبريد الإلكتروني وكلمة المرور، وكل الأدوار تدخل منها.
-Email and password sign-in, shared by every role.
 
-### 03 — لوحة الطبيب · Doctor dashboard
+</div>
 
-![Doctor dashboard](screenshots/03-doctor-dashboard.png)
+*Sign-in: email and password login, shared by every role.*
 
-عدّادات اليوم (مكتمل، قيد الانتظار، إجمالي المواعيد)، جدول مواعيد اليوم، آخر المواعيد المكتملة، واختصار للدعوة التفاعلية.
-Today's counters (completed, waiting, total appointments), today's appointments table, the latest completed appointments, and a shortcut to the live call queue.
+### 03 — لوحة الطبيب
 
-### 04 — حجوزات الطبيب · Doctor bookings
+![لوحة الطبيب](screenshots/03-doctor-dashboard.png)
 
-![Doctor bookings](screenshots/04-doctor-reservations.png)
+<div dir="rtl">
+
+عدّادات اليوم (مكتمل، قيد الانتظار، إجمالي المواعيد)، وجدول مواعيد اليوم، وآخر المواعيد المكتملة، واختصار للدعوة التفاعلية.
+
+</div>
+
+*Doctor dashboard: today's counters (completed, waiting, total appointments), today's appointments table, the latest completed appointments, and a shortcut to the live call queue.*
+
+### 04 — حجوزات الطبيب
+
+![حجوزات الطبيب](screenshots/04-doctor-reservations.png)
+
+<div dir="rtl">
 
 قائمة الحجوزات مع فلترة بالتاريخ والحالة وبحث، وإجراءات لكل حجز: طباعة التفاصيل، طباعة وصفة طبية، تعليم الأجزاء المكتملة، وإتمام الحجز.
-Bookings list with date and status filters and search, and per-booking actions: print details, print a prescription, mark completed parts, complete the booking.
 
-### 05 — ملف المريض · Patient file
+</div>
 
-![Patient file](screenshots/05-doctor-client-file.png)
+*Doctor bookings: the bookings list with date and status filters and search, plus per-booking actions (print details, print a prescription, mark completed parts, complete the booking).*
+
+### 05 — ملف المريض
+
+![ملف المريض](screenshots/05-doctor-client-file.png)
+
+<div dir="rtl">
 
 بيانات المريض (تاريخ الميلاد، السن، الطول، الوزن، العنوان، الوظيفة، الأمراض المزمنة، الملاحظات) وتاريخ مرضي بكل زيارة وحالتها.
-Patient details (date of birth, age, height, weight, address, job, chronic diseases, notes) and a visit history with the status of each visit.
 
-### 06 — التقارير · Reports
+</div>
 
-![Reports](screenshots/06-doctor-reports.png)
+*Patient file: patient details (date of birth, age, height, weight, address, job, chronic diseases, notes) and a visit history with the status of each visit.*
+
+### 06 — التقارير
+
+![التقارير](screenshots/06-doctor-reports.png)
+
+<div dir="rtl">
 
 ملخص الحجوزات والملخص المالي، وتفصيل حسب نوع الفاتورة وطريقة الدفع، مع تصدير PDF.
-Bookings and financial summaries, breakdowns by invoice type and payment method, with PDF export.
 
-### 07 — المالية · Billing
+</div>
 
-![Billing](screenshots/07-doctor-financials.png)
+*Reports: bookings and financial summaries, breakdowns by invoice type and payment method, with PDF export.*
+
+### 07 — المالية
+
+![المالية](screenshots/07-doctor-financials.png)
+
+<div dir="rtl">
 
 إجمالي الإيراد والمحصّل والمتبقي، وحالة كل فاتورة (غير مدفوعة، مدفوعة جزئيًا، مدفوعة) مع طريقة الدفع.
-Revenue, collected and remaining totals, and each invoice's status (unpaid, partially paid, paid) with its payment method.
 
-### 08 — الخريطة التشريحية التفاعلية (2D) · Interactive anatomical map (2D)
+</div>
 
-![Anatomical map](screenshots/08-anatomical-body-map.png)
+*Billing: revenue, collected and remaining totals, and each invoice's status (unpaid, partially paid, paid) with its payment method.*
 
-تسجيل موضع الشكوى ونوعها على الجسم: أوضاع أمامي/خلفي/جانبي، تكبير، اختيار منطقة، وأنواع حالات (ألم، احمرار، تورم، إفرازات، إصابة). خريطة تفاعلية ثنائية الأبعاد، وليست موديل 3D.
-Record the complaint's position and type on the body: front, back and side views, zoom, region selection, and case types (pain, redness, swelling, discharge, injury). An interactive 2D map, not a 3D model.
+### 08 — الخريطة التشريحية التفاعلية
 
-### 09 — المساعدون · Assistants
+![الخريطة التشريحية التفاعلية](screenshots/08-anatomical-body-map.png)
 
-![Assistants](screenshots/09-doctor-assistants.png)
+<div dir="rtl">
+
+تسجيل موضع الشكوى ونوعها على الجسم: أوضاع أمامي وخلفي وجانبي، وتكبير، واختيار منطقة، وأنواع حالات (ألم، احمرار، تورم، إفرازات، إصابة). الخريطة تفاعلية ثنائية الأبعاد وليست موديل ثلاثي الأبعاد.
+
+</div>
+
+*Interactive anatomical map: record the complaint's position and type on the body, with front, back and side views, zoom, region selection and case types (pain, redness, swelling, discharge, injury). The map is interactive 2D, not a 3D model.*
+
+### 09 — المساعدون
+
+![المساعدون](screenshots/09-doctor-assistants.png)
+
+<div dir="rtl">
 
 إدارة المساعدين المرتبطين بحساب الطبيب: إضافة وتعديل وحذف.
-Managing the assistants linked to the doctor's account: add, edit and delete.
 
-### 10 — الأطباء الفرعيون · Sub-doctors
+</div>
 
-![Sub-doctors](screenshots/10-doctor-sub-doctors.png)
+*Assistants: managing the assistants linked to the doctor's account (add, edit, delete).*
+
+### 10 — الأطباء الفرعيون
+
+![الأطباء الفرعيون](screenshots/10-doctor-sub-doctors.png)
+
+<div dir="rtl">
 
 الأطباء الفرعيون المرتبطون بالطبيب الأساسي.
-Sub-doctors attached to the main doctor.
 
-### 11 — لوحة المساعد · Assistant dashboard
+</div>
 
-![Assistant dashboard](screenshots/11-assistant-dashboard.png)
+*Sub-doctors: the sub-doctors attached to the main doctor.*
 
-لوحة المساعد: نفس عدّادات التشغيل، إجراءات سريعة (حجز موعد جديد، إضافة عميل)، وزر تفعيل/إيقاف الاستدعاء الصوتي.
-The assistant dashboard: the same operational counters, quick actions (new booking, new client), and a toggle for voice calling.
+### 11 — لوحة المساعد
 
-### 12 — حجوزات المساعد · Assistant bookings
+![لوحة المساعد](screenshots/11-assistant-dashboard.png)
 
-![Assistant bookings](screenshots/12-assistant-reservations.png)
+<div dir="rtl">
+
+لوحة المساعد: نفس عدّادات التشغيل، وإجراءات سريعة (حجز موعد جديد، إضافة عميل)، وزر تفعيل وإيقاف الاستدعاء الصوتي.
+
+</div>
+
+*Assistant dashboard: the same operational counters, quick actions (new booking, new client), and a toggle for voice calling.*
+
+### 12 — حجوزات المساعد
+
+![حجوزات المساعد](screenshots/12-assistant-reservations.png)
+
+<div dir="rtl">
 
 قائمة الحجوزات من حساب المساعد بنفس أدوات الفلترة والإجراءات.
-The bookings list as seen from an assistant account, with the same filters and actions.
 
-### 13 — لوحة الأدمن · Admin panel
+</div>
 
-![Admin panel](screenshots/13-admin-doctors.png)
+*Assistant bookings: the bookings list as seen from an assistant account, with the same filters and actions.*
 
-إدارة الأطباء والعيادات: خطة الاشتراك وحالته (نشط / منتهي)، وعدد المساعدين والعملاء لكل عيادة. هذه الشاشة توضح أن المنصة SaaS متعدد العيادات.
-Doctors and clinics management: subscription plan and status (active / expired), with assistant and client counts per clinic. This screen shows the multi-tenant SaaS model.
+### 13 — لوحة الأدمن
+
+![لوحة الأدمن](screenshots/13-admin-doctors.png)
+
+<div dir="rtl">
+
+إدارة الأطباء والعيادات: خطة الاشتراك وحالته (نشط أو منتهي)، وعدد المساعدين والعملاء لكل عيادة. هذه الشاشة توضح أن المنصة SaaS متعدد العيادات.
+
+</div>
+
+*Admin panel: doctors and clinics management with each clinic's subscription plan and status (active or expired) and its assistant and client counts. This screen shows the multi-tenant SaaS model.*
 
 ---
 
