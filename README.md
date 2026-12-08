@@ -96,7 +96,13 @@ A web platform that runs a clinic's daily work in one place. Each clinic has its
 
 ## Screenshots · صور المنصة
 
-تحت كل صورة تعليق بالعربي ثم بالإنجليزي. · Each screenshot is captioned in Arabic, then in English.
+<div dir="rtl">
+
+تحت كل صورة تعليق بالعربي، ثم تعليق بالإنجليزي.
+
+</div>
+
+Each screenshot is captioned in Arabic, then in English.
 
 ### 01 — صفحة الهبوط
 
