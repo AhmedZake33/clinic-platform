@@ -1,13 +1,17 @@
 # نظام إدارة العيادات · Clinic Management Platform
 
-منصة ويب لإدارة العيادات، متعددة العيادات (multi-tenant): حجوزات ومواعيد، طابور انتظار باستدعاء صوتي، ملفات مرضى وتاريخ مرضي، تقارير وماليات، وأدوار للأدمن والطبيب والمساعد.
+<div dir="rtl">
+
+منصة ويب متعددة العيادات لإدارة العيادات: حجوزات ومواعيد، طابور انتظار باستدعاء صوتي، ملفات مرضى وتاريخ مرضي، تقارير وماليات، وأدوار للأدمن والطبيب والمساعد.
+
+</div>
+
 A multi-tenant clinic management platform: bookings, a waiting queue with voice calling, patient records, reports and billing, with admin, doctor and assistant roles.
 
-- **الموقع · Live:** <https://clinic.tafratech.com>
+- **Live site:** <https://clinic.tafratech.com>
 - **Backend:** <https://github.com/AhmedZake33/clinic-backend>
 - **Frontend:** <https://github.com/AhmedZake33/clinic-frontend>
 
-> هذا الريبو عرض: نظرة عامة وصور من المنصة. الكود في الريبوهين المرتبطين أعلاه.
 > This repository is a showcase: an overview and screenshots. The source code lives in the two repositories linked above.
 
 ---
@@ -19,6 +23,10 @@ A multi-tenant clinic management platform: bookings, a waiting queue with voice 
 ### عن المنصة
 
 منصة ويب لإدارة عمل العيادة من مكان واحد. كل عيادة لها حساب طبيب مستقل، وله مساعدون وأطباء فرعيون، وكل عيادة تُدار من لوحة أدمن مركزية فيها خطة الاشتراك وحالته.
+
+هذا الريبو عرض: نظرة عامة وصور من المنصة، والكود في الريبوهين المرتبطين في الأعلى.
+
+**الموقع الحي:** <https://clinic.tafratech.com>
 
 ### المزايا
 
