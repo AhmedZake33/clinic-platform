@@ -9,10 +9,9 @@
 A multi-tenant clinic management platform: bookings, a waiting queue with voice calling, patient records, reports and billing, with admin, doctor and assistant roles.
 
 - **Live site:** <https://clinic.tafratech.com>
-- **Backend:** <https://github.com/AhmedZake33/clinic-backend>
-- **Frontend:** <https://github.com/AhmedZake33/clinic-frontend>
+- **Source:** private; happy to walk through it on request.
 
-> This repository is a showcase: an overview and screenshots. The source code lives in the two repositories linked above.
+> This repository is a showcase: an overview and screenshots. The source code is private; I am happy to walk through it on request.
 
 ---
 
@@ -24,7 +23,7 @@ A multi-tenant clinic management platform: bookings, a waiting queue with voice 
 
 منصة ويب لإدارة عمل العيادة من مكان واحد. كل عيادة لها حساب طبيب مستقل، وله مساعدون وأطباء فرعيون، وكل عيادة تُدار من لوحة أدمن مركزية فيها خطة الاشتراك وحالته.
 
-هذا الريبو عرض: نظرة عامة وصور من المنصة، والكود في الريبوهين المرتبطين في الأعلى.
+هذا الريبو عرض: نظرة عامة وصور من المنصة، والكود المصدري private، وممكن أشرحه لو حابب.
 
 **الموقع الحي:** <https://clinic.tafratech.com>
 
